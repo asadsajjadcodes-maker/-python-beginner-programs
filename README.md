@@ -58,7 +58,7 @@ python-beginner-programs/
 | # | Program | Category | Core Concepts Practised | Source File |
 |---:|---|---|---|---|
 | **01** | Greatest of Four Numbers | Utilities | Conditional branching (`if/elif/else`) and comparison operators | [`greatest_of_four_numbers.py`](utilities/greatest_of_four_numbers.py) |
-| **02** | Student Marks Sheet | Utilities | Percentage calculation, pass/fail thresholds, and input validation | [`students_marks_sheet.py`](utilities/students_marks_sheet.py) |
+| **02** | Student Marks Sheet | Utilities | Per-subject and overall percentage calculation with pass/fail thresholds | [`students_marks_sheet.py`](utilities/students_marks_sheet.py) |
 | **03** | Simple Calculator | Mini Projects | Interactive arithmetic operations and user input handling | [`simple_calculator.py`](mini_projects/simple_calculator.py) |
 | **04** | Number Guessing Game | Mini Projects | `random` module, `while` loops, and attempt tracking | [`simple_guess_game.py`](mini_projects/simple_guess_game.py) |
 | **05** | Simple Spam Filter | Mini Projects | Substring matching and case-insensitive keyword detection | [`simple_spam_filter.py`](mini_projects/simple_spam_filter.py) |
@@ -73,7 +73,7 @@ python-beginner-programs/
 | **14** | File Read & Write Demo | File Handling | Context managers (`with open`), write/append modes, and keyword search | [`file_read_write_demo.py`](file_handling/file_read_write_demo.py) |
 | **15** | Multiplication Tables File Generator | File Handling | Automated batch generation of multiplication tables (2–20) to disk | [`tables_generator_files.py`](file_handling/tables_generator_files.py) |
 | **16** | Word Censor Filter | Utilities | File reading/writing, `try/except FileNotFoundError`, and string replacement | [`words_censor_filter.py`](utilities/words_censor_filter.py) |
-| **17** | Random Password Generator | Utilities | Character set sampling and secure random string generation | [`random_password_generator.py`](utilities/random_password_generator.py) |
+| **17** | Random Password Generator | Utilities | Character set sampling (`string`) and random password generation with the `random` module | [`random_password_generator.py`](utilities/random_password_generator.py) |
 
 ---
 
